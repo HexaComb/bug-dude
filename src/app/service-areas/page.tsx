@@ -60,6 +60,13 @@ export default function ServiceAreasPage() {
           <article key={city.name} className="guide-item">
             <h3>{city.name}, California</h3>
             <p>{city.description}</p>
+            {city.name === "Sanger" && (
+              <p>
+                Seeing signs of bed bugs in a Sanger home or rental? Check our{" "}
+                <Link href={siteConfig.pages.bedBugExterminatorFresno.path}>bed bug service guide</Link>
+                {" "}or <Link href="/#estimate">request an estimate for your address</Link>.
+              </p>
+            )}
             <p>{city.county} · {siteConfig.hours.display}</p>
           </article>
         ))}
