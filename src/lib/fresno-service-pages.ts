@@ -40,7 +40,7 @@ export const fresnoServicePages = {
     path: bedBugsMeta.path,
     title: bedBugsMeta.title,
     description: bedBugsMeta.description,
-    heading: "Bed bugs in Fresno mattresses, sofas, and rentals.",
+    heading: "Bed bug treatment in Fresno.",
     intro:
       "Bites after a night's sleep, blood spots on sheets, or a bug in a mattress seam? The Bug Dude treats bed bugs in Fresno-area homes, apartments, and businesses. Call or send what you're seeing.",
     overview:
@@ -137,7 +137,7 @@ export const fresnoServicePages = {
     path: rodentsMeta.path,
     title: rodentsMeta.title,
     description: rodentsMeta.description,
-    heading: "Mice and rats in Fresno garages, kitchens, and warehouses.",
+    heading: "Fresno rodent control for mice and rats.",
     intro:
       "Droppings in the garage, scratching in a ceiling at night, or chew marks on a food bag? The Bug Dude handles rodent control for Fresno homes, rentals, and businesses. Call or leave a note.",
     overview:
@@ -235,7 +235,7 @@ export const fresnoServicePages = {
     path: roachesMeta.path,
     title: roachesMeta.title,
     description: roachesMeta.description,
-    heading: "Kitchen roaches in Fresno homes, apartments, and restaurants.",
+    heading: "Roach control for Fresno homes and restaurants.",
     intro:
       "Roaches at night in the kitchen, pepper-like droppings behind a stove, or a sticky trap that filled up overnight? The Bug Dude treats roaches in Fresno homes and businesses. Call or request an estimate.",
     overview:

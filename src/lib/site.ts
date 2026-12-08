@@ -152,9 +152,9 @@ export const siteConfig = {
   pages: {
     home: {
       path: "/",
-      title: "The Bug Dude | Fresno Pest Control",
+      title: "Fresno Pest Control for Homes & Businesses | The Bug Dude",
       description:
-        "Pest control for Fresno businesses, rentals, and homes. Call 559-321-6230 or request an estimate.",
+        "Need pest control in Fresno? Get help with mice, rats, bed bugs, roaches, and ants at your home, rental, or business. Call or text 559-321-6230 for an estimate.",
     },
     commercial: {
       path: "/commercial",

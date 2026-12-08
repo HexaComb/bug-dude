@@ -141,10 +141,10 @@ export default function Home() {
           <div className="hero-inner">
             <div className="hero-copy hero-arrival">
               <h1>
-                Pest control for Fresno and Madera Counties.
+                Fresno pest control for businesses and homes.
               </h1>
               <p>
-                Help from <a className="link-underline" href="https://maps.app.goo.gl/qN2BHRUq56qPzWq46" target="_blank" rel="noopener noreferrer">your neighbor</a> with commercial properties, rentals, and homes. Call or text with what you&apos;re seeing and we&apos;ll put together an estimate.
+                Get help from <a className="link-underline" href="https://maps.app.goo.gl/qN2BHRUq56qPzWq46" target="_blank" rel="noopener noreferrer">your neighbor</a> with pests at your shop, rental, or home. Call or text us about what you’ve seen and where you found it. We’ll put together an estimate.
               </p>
               <div className="hero-conversion">
                 <div className="action-row">
@@ -207,7 +207,7 @@ export default function Home() {
         <ScrollReveal className="commercial-reveal">
           <section className="commercial-band" id="commercial">
             <div className="section">
-              <h2>For Fresno.</h2>
+              <h2>Commercial pest control in Fresno.</h2>
               <p className="section-intro">
                 Offices, restaurants, rentals, warehouses. If you manage the property and pests showed up, call us. No pitch.
               </p>
