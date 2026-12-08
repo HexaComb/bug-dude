@@ -172,7 +172,7 @@ export const siteConfig = {
       path: "/service-areas",
       title: "Pest Control in Fresno, Sanger & Madera",
       description:
-        "The Bug Dude serves homes, rentals, and businesses in Fresno, Sanger, Madera, and Fresno and Madera counties. Call 559-321-6230 for an estimate.",
+        "Pest control for homes, rentals, and businesses in Fresno, Sanger, and Madera. Get help with bed bugs, roaches, and rodents. Call or text for an estimate.",
     },
     bedBugExterminatorFresno: {
       path: "/bed-bug-exterminator-fresno",

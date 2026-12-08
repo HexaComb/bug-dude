@@ -89,12 +89,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           src="https://www.googletagmanager.com/gtag/js?id=G-8TLW5YSXKP"
           strategy="afterInteractive"
         />
-        <Script id="google-analytics" strategy="afterInteractive">
+        <Script id="google-analytics" strategy="beforeInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){window.dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-8TLW5YSXKP');
+            document.addEventListener('click', function (event) {
+              const link = event.target instanceof Element && event.target.closest('a[href]');
+              if (link && link.protocol === 'tel:') gtag('event', 'click_to_call');
+              if (link && link.protocol === 'sms:') gtag('event', 'click_to_text');
+            }, true);
           `}
         </Script>
       </body>

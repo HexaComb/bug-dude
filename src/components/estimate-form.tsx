@@ -2,6 +2,12 @@
 
 import { FormEvent, useState } from "react";
 
+declare global {
+  interface Window {
+    gtag?: (command: "event", name: "generate_lead", params: { method: "estimate_form" }) => void;
+  }
+}
+
 type EstimateFormProps = {
   defaultPestIssue?: string;
 };
@@ -15,13 +21,21 @@ export function EstimateForm({ defaultPestIssue }: EstimateFormProps) {
     setStatus("sending");
     setMessage("");
     const form = event.currentTarget;
-    const result = await fetch("/api/estimate", { method: "POST", body: new FormData(form) });
-    const body = await result.json().catch(() => ({}));
-    if (!result.ok) {
+    let result: Response;
+    try {
+      result = await fetch("/api/estimate", { method: "POST", body: new FormData(form) });
+    } catch {
       setStatus("error");
-      setMessage(body.error ?? "We couldn't send that request. Please call us at 559-321-6230.");
+      setMessage("We couldn't confirm your request. Please call us at 559-321-6230.");
       return;
     }
+    const body = await result.json().catch(() => ({}));
+    if (!result.ok || body?.ok !== true) {
+      setStatus("error");
+      setMessage(body?.error ?? "We couldn't send that request. Please call us at 559-321-6230.");
+      return;
+    }
+    window.gtag?.("event", "generate_lead", { method: "estimate_form" });
     form.reset();
     setStatus("success");
     setMessage("Thanks. We got your note and will call back soon.");
