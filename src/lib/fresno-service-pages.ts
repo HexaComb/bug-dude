@@ -118,9 +118,9 @@ export const fresnoServicePages = {
     defaultPestIssue: "Bed bugs in a Fresno home or rental.",
     faqs: [
       {
-        question: "Do you treat bed bugs in Fresno apartments and homes?",
+        question: "How do I get a bed bug treatment estimate in Fresno?",
         answer:
-          "Yes. Homes, rentals, and businesses. Tell us the room and what you saw—bites, stains, or a live bug—and we will follow up with estimate options.",
+          "Tell us whether it’s a house, apartment, or business, which rooms are affected, and what you found. A bug in a mattress seam or dark spots on a sofa are useful details. Call, text, or send the estimate form below.",
       },
       {
         question: "Can I get same-day bed bug service?",
@@ -220,9 +220,9 @@ export const fresnoServicePages = {
           "Yes. Rodent control for homes, rentals, restaurants, warehouses, and other businesses. Tell us where you are seeing droppings, chewing, or noise.",
       },
       {
-        question: "Is rodent control only for houses?",
+        question: "What do you need for a rodent control estimate?",
         answer:
-          "No. Facilities and property managers call about garages, units, receiving areas, and dumpster lines too. Describe the site and we will follow up.",
+          "Tell us your Fresno address, the type of building, and where you have seen droppings or heard scratching. If tenants in several units have reported mice or rats, tell us which units. We’ll use those details to discuss the visit and price.",
       },
       {
         question: "Do I need a long-term rodent contract?",

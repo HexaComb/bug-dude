@@ -184,13 +184,13 @@ export const siteConfig = {
       path: "/rodent-control-fresno",
       title: "Rodent Control in Fresno",
       description:
-        "Rodent control in Fresno for mice and rats at homes, rentals, and businesses. Call 559-321-6230 or request an estimate.",
+        "Hearing scratching in the attic or finding droppings in the garage? Get mouse and rat control in Fresno for your home, rental, or business. Request an estimate.",
     },
     roachControlFresno: {
       path: "/roach-control-fresno",
       title: "Roach Control in Fresno",
       description:
-        "Roach control in Fresno for kitchens, apartments, and businesses. Call 559-321-6230 or request an estimate.",
+        "Looking for a cockroach exterminator in Fresno? See signs of German roaches in kitchens and apartments, then call or text The Bug Dude for an estimate.",
     },
   },
 } as const;
