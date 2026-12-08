@@ -38,6 +38,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    ...["/service-areas/fresno", "/service-areas/sanger"].map((path) => ({
+      url: absoluteUrl(path),
+      lastModified,
+    })),
     {
       url: absoluteUrl(siteConfig.pages.bedBugExterminatorFresno.path),
       lastModified,
