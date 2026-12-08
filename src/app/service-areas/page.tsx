@@ -60,6 +60,9 @@ export default function ServiceAreasPage() {
           <article key={city.name} className="guide-item">
             <h3>{city.name}, California</h3>
             <p>{city.description}</p>
+            {(city.name === "Fresno" || city.name === "Sanger") && (
+              <p><Link href={`/service-areas/${city.name.toLowerCase()}`}>{city.name} pest control guide and estimates</Link></p>
+            )}
             {city.name === "Fresno" && (
               <p>
                 Hearing scratching in the attic? Start with <Link href={siteConfig.pages.rodentControlFresno.path}>mouse and rat control</Link>.

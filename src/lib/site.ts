@@ -342,6 +342,7 @@ export function buildServiceJsonLd(input: {
   description: string;
   serviceType: string;
   image?: string;
+  city?: string;
 }): JsonLd {
   const url = absoluteUrl(input.path);
   return {
@@ -355,7 +356,7 @@ export function buildServiceJsonLd(input: {
     ...(input.image ? { image: absoluteUrl(input.image) } : {}),
     areaServed: {
       "@type": "City",
-      name: siteConfig.locality,
+      name: input.city ?? siteConfig.locality,
       containedInPlace: {
         "@type": "State",
         name: "California",
