@@ -60,6 +60,13 @@ export default function ServiceAreasPage() {
           <article key={city.name} className="guide-item">
             <h3>{city.name}, California</h3>
             <p>{city.description}</p>
+            {city.name === "Fresno" && (
+              <p>
+                Hearing scratching in the attic? Start with <Link href={siteConfig.pages.rodentControlFresno.path}>mouse and rat control</Link>.
+                {" "}For pests indoors, see <Link href={siteConfig.pages.roachControlFresno.path}>kitchen roach control</Link>
+                {" "}or <Link href={siteConfig.pages.bedBugExterminatorFresno.path}>bed bug treatment</Link>.
+              </p>
+            )}
             {city.name === "Sanger" && (
               <p>
                 Seeing signs of bed bugs in a Sanger home or rental? Check our{" "}

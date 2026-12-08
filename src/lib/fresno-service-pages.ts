@@ -40,7 +40,7 @@ export const fresnoServicePages = {
     path: bedBugsMeta.path,
     title: bedBugsMeta.title,
     description: bedBugsMeta.description,
-    heading: "Bed bugs in Fresno mattresses, sofas, and rentals.",
+    heading: "Bed bug treatment in Fresno.",
     intro:
       "Bites after a night's sleep, blood spots on sheets, or a bug in a mattress seam? The Bug Dude treats bed bugs in Fresno-area homes, apartments, and businesses. Call or send what you're seeing.",
     overview:
@@ -118,9 +118,9 @@ export const fresnoServicePages = {
     defaultPestIssue: "Bed bugs in a Fresno home or rental.",
     faqs: [
       {
-        question: "Do you treat bed bugs in Fresno apartments and homes?",
+        question: "How do I get a bed bug treatment estimate in Fresno?",
         answer:
-          "Yes. Homes, rentals, and businesses. Tell us the room and what you saw—bites, stains, or a live bug—and we will follow up with estimate options.",
+          "Tell us whether it’s a house, apartment, or business, which rooms are affected, and what you found. A bug in a mattress seam or dark spots on a sofa are useful details. Call, text, or send the estimate form below.",
       },
       {
         question: "Can I get same-day bed bug service?",
@@ -137,7 +137,7 @@ export const fresnoServicePages = {
     path: rodentsMeta.path,
     title: rodentsMeta.title,
     description: rodentsMeta.description,
-    heading: "Mice and rats in Fresno garages, kitchens, and warehouses.",
+    heading: "Fresno rodent control for mice and rats.",
     intro:
       "Droppings in the garage, scratching in a ceiling at night, or chew marks on a food bag? The Bug Dude handles rodent control for Fresno homes, rentals, and businesses. Call or leave a note.",
     overview:
@@ -220,9 +220,9 @@ export const fresnoServicePages = {
           "Yes. Rodent control for homes, rentals, restaurants, warehouses, and other businesses. Tell us where you are seeing droppings, chewing, or noise.",
       },
       {
-        question: "Is rodent control only for houses?",
+        question: "What do you need for a rodent control estimate?",
         answer:
-          "No. Facilities and property managers call about garages, units, receiving areas, and dumpster lines too. Describe the site and we will follow up.",
+          "Tell us your Fresno address, the type of building, and where you have seen droppings or heard scratching. If tenants in several units have reported mice or rats, tell us which units. We’ll use those details to discuss the visit and price.",
       },
       {
         question: "Do I need a long-term rodent contract?",
@@ -235,7 +235,7 @@ export const fresnoServicePages = {
     path: roachesMeta.path,
     title: roachesMeta.title,
     description: roachesMeta.description,
-    heading: "Kitchen roaches in Fresno homes, apartments, and restaurants.",
+    heading: "Roach control for Fresno homes and restaurants.",
     intro:
       "Roaches at night in the kitchen, pepper-like droppings behind a stove, or a sticky trap that filled up overnight? The Bug Dude treats roaches in Fresno homes and businesses. Call or request an estimate.",
     overview:
